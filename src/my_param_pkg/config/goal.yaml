@@ -1,0 +1,4 @@
+/pure_pursuit_node:
+  ros__parameters:
+      goal_x: 2.469250202178955
+      goal_y: 0.5062982439994812

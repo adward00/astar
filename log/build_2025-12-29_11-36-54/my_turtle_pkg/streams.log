@@ -1,0 +1,28 @@
+[0.409s] Invoking command in '/home/mg0220/launch/src/my_turtle_pkg': PYTHONPATH=/home/mg0220/launch/build/my_turtle_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mg0220/launch/install/my_turtle_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_turtle_pkg build --build-base /home/mg0220/launch/build/my_turtle_pkg/build install --record /home/mg0220/launch/build/my_turtle_pkg/install.log --single-version-externally-managed install_data
+[0.560s] running egg_info
+[0.561s] writing ../../build/my_turtle_pkg/my_turtle_pkg.egg-info/PKG-INFO
+[0.561s] writing dependency_links to ../../build/my_turtle_pkg/my_turtle_pkg.egg-info/dependency_links.txt
+[0.561s] writing entry points to ../../build/my_turtle_pkg/my_turtle_pkg.egg-info/entry_points.txt
+[0.561s] writing requirements to ../../build/my_turtle_pkg/my_turtle_pkg.egg-info/requires.txt
+[0.561s] writing top-level names to ../../build/my_turtle_pkg/my_turtle_pkg.egg-info/top_level.txt
+[0.562s] reading manifest file '../../build/my_turtle_pkg/my_turtle_pkg.egg-info/SOURCES.txt'
+[0.563s] writing manifest file '../../build/my_turtle_pkg/my_turtle_pkg.egg-info/SOURCES.txt'
+[0.563s] running build
+[0.563s] running build_py
+[0.563s] copying my_turtle_pkg/short_path.py -> /home/mg0220/launch/build/my_turtle_pkg/build/lib/my_turtle_pkg
+[0.563s] running install
+[0.564s] running install_lib
+[0.564s] copying /home/mg0220/launch/build/my_turtle_pkg/build/lib/my_turtle_pkg/short_path.py -> /home/mg0220/launch/install/my_turtle_pkg/lib/python3.10/site-packages/my_turtle_pkg
+[0.564s] byte-compiling /home/mg0220/launch/install/my_turtle_pkg/lib/python3.10/site-packages/my_turtle_pkg/short_path.py to short_path.cpython-310.pyc
+[0.565s] running install_data
+[0.565s] running install_egg_info
+[0.566s] removing '/home/mg0220/launch/install/my_turtle_pkg/lib/python3.10/site-packages/my_turtle_pkg-0.0.0-py3.10.egg-info' (and everything under it)
+[0.566s] Copying ../../build/my_turtle_pkg/my_turtle_pkg.egg-info to /home/mg0220/launch/install/my_turtle_pkg/lib/python3.10/site-packages/my_turtle_pkg-0.0.0-py3.10.egg-info
+[0.567s] running install_scripts
+[0.580s] Installing circle_node script to /home/mg0220/launch/install/my_turtle_pkg/lib/my_turtle_pkg
+[0.580s] Installing goal script to /home/mg0220/launch/install/my_turtle_pkg/lib/my_turtle_pkg
+[0.580s] Installing line_follow script to /home/mg0220/launch/install/my_turtle_pkg/lib/my_turtle_pkg
+[0.580s] Installing map script to /home/mg0220/launch/install/my_turtle_pkg/lib/my_turtle_pkg
+[0.581s] Installing short_path script to /home/mg0220/launch/install/my_turtle_pkg/lib/my_turtle_pkg
+[0.581s] writing list of installed files to '/home/mg0220/launch/build/my_turtle_pkg/install.log'
+[0.595s] Invoked command in '/home/mg0220/launch/src/my_turtle_pkg' returned '0': PYTHONPATH=/home/mg0220/launch/build/my_turtle_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mg0220/launch/install/my_turtle_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_turtle_pkg build --build-base /home/mg0220/launch/build/my_turtle_pkg/build install --record /home/mg0220/launch/build/my_turtle_pkg/install.log --single-version-externally-managed install_data

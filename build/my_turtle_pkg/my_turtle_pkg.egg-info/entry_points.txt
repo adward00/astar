@@ -1,0 +1,7 @@
+[console_scripts]
+astar = my_turtle_pkg.astar:main
+circle_node = my_turtle_pkg.circle_turtle:main
+goal = my_turtle_pkg.goal:main
+line_follow = my_turtle_pkg.auto:main
+map = my_turtle_pkg.map:main
+
